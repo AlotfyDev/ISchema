@@ -1,0 +1,102 @@
+
+
+{
+  "version": "1.0",
+  "endianness": "little",
+  "alignment": 8,
+  "is_valid": true,
+  "fields": [
+    {
+      "name": "time",
+      "type": "int64",
+      "size": 8,
+      "alignment": 8,
+      "offset": 0,
+      "validation_rules": {
+        "required": true
+      }
+    },
+    {
+      "name": "bid",
+      "type": "double",
+      "size": 8,
+      "alignment": 8,
+      "offset": 8,
+      "validation_rules": {
+        "required": true,
+        "min_value": 0.0
+      }
+    },
+    {
+      "name": "ask",
+      "type": "double",
+      "size": 8,
+      "alignment": 8,
+      "offset": 16,
+      "validation_rules": {
+        "required": true,
+        "min_value": 0.0
+      }
+    },
+    {
+      "name": "last",
+      "type": "double",
+      "size": 8,
+      "alignment": 8,
+      "offset": 24,
+      "validation_rules": {}
+    },
+    {
+      "name": "volume",
+      "type": "int64",
+      "size": 8,
+      "alignment": 8,
+      "offset": 32,
+      "validation_rules": {
+        "min_value": 0
+      }
+    },
+    {
+      "name": "time_msc",
+      "type": "int64",
+      "size": 8,
+      "alignment": 8,
+      "offset": 40,
+      "validation_rules": {
+        "required": true
+      }
+    },
+    {
+      "name": "flags",
+      "type": "uint32",
+      "size": 4,
+      "alignment": 4,
+      "offset": 48,
+      "validation_rules": {}
+    },
+    {
+      "name": "volume_real",
+      "type": "double",
+      "size": 8,
+      "alignment": 8,
+      "offset": 56,
+      "validation_rules": {
+        "min_value": 0.0
+      }
+    },
+    {
+      "name": "valid",
+      "type": "uint8",
+      "size": 1,
+      "alignment": 1,
+      "offset": 64,
+      "validation_rules": {}
+    }
+
+  ]
+}
+
+
+
+
+    
